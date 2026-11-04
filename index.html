@@ -3,17 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joseph Haccandy — Développeur IA & Data</title>
+  <title>Joseph Haccandy · Financial Data Analyst · Finance d'entreprise, Data &amp; IA</title>
+  <meta name="description" content="Attouman Joseph Marie Haccandy, Financial Data Analyst en MSc à l'INSEEC. Recherche une alternance ou un stage en contrôle de gestion, FP&amp;A, analyse financière, risques ou finance de marché." />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="static/css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <div id="scroll-progress"></div>
+  <a href="#main" class="skip-link">Aller au contenu</a>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
 
   <!-- Dots chapitres -->
-  <nav id="chapter-dots">
+  <nav id="chapter-dots" aria-label="Chapitres">
     <a href="#hero"       class="cdot active"><span class="cdot-pip"></span><span class="cdot-label">Prologue</span></a>
     <a href="#about"      class="cdot"><span class="cdot-pip"></span><span class="cdot-label">L'Architecte</span></a>
     <a href="#experience" class="cdot"><span class="cdot-pip"></span><span class="cdot-label">Les Batailles</span></a>
@@ -25,9 +30,9 @@
   </nav>
 
   <!-- ══════════ NAV ══════════ -->
-  <nav id="nav">
+  <nav id="nav" aria-label="Navigation principale">
     <div class="nav-inner">
-      <span class="nav-logo">JH</span>
+      <a href="#hero" class="nav-logo" aria-label="Joseph Haccandy, retour au Prologue">JH</a>
       <ul class="nav-links">
         <li><a href="#hero">Prologue</a></li>
         <li><a href="#about">Acte I</a></li>
@@ -38,37 +43,62 @@
         <li><a href="#loisirs">Acte VI</a></li>
         <li><a href="#contact">Épilogue</a></li>
       </ul>
-      <a href="static/cv/cv-complet.pdf" download class="nav-cta magnetic">↓ CV</a>
+      <a href="static/cv/cv-finance-data.pdf" download class="nav-cta magnetic" aria-label="Télécharger mon CV">↓ CV</a>
     </div>
   </nav>
 
   <!-- ══════════════════════════════════════════════
        HERO · PROLOGUE
   ═══════════════════════════════════════════════════ -->
+  <main id="main">
   <section id="hero">
     <!-- Fond : éclairage de scène + Adinkra en filigrane -->
-    <div class="hero-stage-bg">
+    <div class="hero-stage-bg" aria-hidden="true">
       <div class="stage-glow glow-terra"></div>
       <div class="stage-glow glow-kente"></div>
       <div class="stage-glow glow-green"></div>
       <div class="hero-grid"></div>
     </div>
     <!-- Adinkra en filigrane -->
-    <div class="adinkra-bg-pattern" style="background-image:url('image/villageois.png')"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/villageois.png')"></div>
 
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="chapter-mark reveal">— Prologue</div>
+        <div class="chapter-mark reveal">Prologue</div>
         <div class="hero-tag reveal">Disponible pour alternance / stage</div>
         <h1 class="hero-name reveal">
           <span class="line">Joseph</span>
           <span class="line accent" id="scramble-target">Haccandy</span>
         </h1>
-        <p class="hero-role reveal">Développeur <span class="hl-terra">IA</span> & <span class="hl-kente">Data</span></p>
-        <p class="hero-desc reveal"><em>Avant le rideau… une silhouette se dessine dans la lumière des données. Elle a un nom — et une histoire à raconter.</em></p>
+        <p class="hero-role reveal">Financial Data Analyst <span class="hero-role-sep">·</span> <span class="hl-kente">Finance d'entreprise, Data &amp; IA</span></p>
+
+        <!-- Le programme de salle : ce qu'un recruteur en finance doit voir d'abord -->
+        <dl class="playbill reveal">
+          <div class="playbill-row playbill-lead">
+            <dt>Ce que je recherche</dt>
+            <dd>
+              Une alternance ou un stage en <strong>contrôle de gestion, FP&amp;A, analyse financière, risques ou finance de marché</strong>.
+              <span class="playbill-note">Alternance de 24 mois (1 semaine école / 3 semaines entreprise), disponible immédiatement, ou stage de 6 mois dès janvier 2027. <a href="static/cv/calendrier-alternance-inseec-2026-2028.pdf" target="_blank" rel="noopener">Voir le calendrier INSEEC (PDF)</a></span>
+            </dd>
+          </div>
+          <div class="playbill-row">
+            <dt>Formation</dt>
+            <dd><a href="#formation">MSc Data Management, IA &amp; Stratégie Financière</a>, INSEEC, Paris La Défense (2026 – 2028)</dd>
+          </div>
+          <div class="playbill-row">
+            <dt>Pilotage financier</dt>
+            <dd><a href="#exp-santa">Santa-Shop, 30 mois</a> : chiffre d'affaires, coûts, marges et rentabilité par produit sur Excel</dd>
+          </div>
+          <div class="playbill-row">
+            <dt>À l'affiche</dt>
+            <dd><a href="#projets" data-open-project="pd-agent">Agent IA d'analyse de rapports annuels</a> (en cours)</dd>
+          </div>
+        </dl>
+
+        <p class="hero-desc reveal"><em>Avant le rideau… une silhouette se dessine dans la lumière des données. Elle a un nom, et une histoire à raconter.</em></p>
         <div class="hero-actions reveal">
           <a href="#about" class="btn-primary magnetic">Ouvrir le rideau</a>
-          <a href="static/cv/cv-complet.pdf" download class="btn-ghost magnetic">
+          <a href="static/cv/cv-finance-data.pdf" download class="btn-ghost magnetic">
             <svg viewBox="0 0 20 20" fill="none" width="16"><path d="M10 3v10M6 9l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="3" y="15" width="14" height="2" rx="1" fill="currentColor" opacity=".5"/></svg>
             Télécharger CV
           </a>
@@ -78,13 +108,13 @@
       <div class="hero-visual" id="hero-visual">
         <div class="portrait-wrap" id="portrait-frame">
           <div class="portrait-kente-border"></div>
-          <img src="image/moi-IAgenerated.png" alt="Joseph Haccandy" class="portrait-img" />
+          <img src="image/moi-IAgenerated.png" alt="Portrait de Joseph Haccandy" class="portrait-img" width="1024" height="1536" fetchpriority="high" />
           <div class="portrait-caption">Joseph Haccandy · Portrait, 2024</div>
         </div>
-        <div class="float-badge b1">Python</div>
-        <div class="float-badge b2">Talend</div>
-        <div class="float-badge b3">SQL</div>
-        <div class="float-badge b4">ML</div>
+        <div class="float-badge b1" aria-hidden="true">Power BI</div>
+        <div class="float-badge b2" aria-hidden="true">Excel</div>
+        <div class="float-badge b3" aria-hidden="true">SQL</div>
+        <div class="float-badge b4" aria-hidden="true">Python</div>
       </div>
     </div>
 
@@ -95,27 +125,28 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       ABOUT · ACTE I  — symbole : Infidèle (nœud)
+       ABOUT · ACTE I, symbole : Infidèle (nœud)
   ═══════════════════════════════════════════════════ -->
   <section id="about">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/infidele.png'); opacity:.022;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/infidele.png'); opacity:.022;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">I</div>
+        <div class="act-number" aria-hidden="true">I</div>
         <div>
           <div class="section-label">
-            <img src="image/infidele.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/infidele.png" class="adinkra-icon" alt="" />
             À propos
           </div>
           <h2 class="section-title">L'<span class="accent">Architecte</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"Il y a ceux qui voient les données comme un obstacle. Il y a ceux qui y lisent une histoire. Joseph Haccandy, lui — les transforme en décisions."</p>
+      <p class="chapter-quote reveal">« Il y a ceux qui voient les données comme un obstacle. Il y a ceux qui y lisent une histoire. Joseph Haccandy, lui, les transforme en décisions. »</p>
       <div class="about-grid">
         <div class="about-text reveal">
-          <p>Passionné par la transformation des données en décisions stratégiques et la création d'applications intelligentes. J'interviens sur l'ensemble de la chaîne de traitement, de la collecte au déploiement.</p>
-          <p>Actuellement en <strong>Bachelor Ingénierie IA</strong> à EPSI Lille, je cherche une <strong>alternance stimulante</strong> pour contribuer à des projets data à fort impact.</p>
+          <p class="about-lead">Attouman Joseph Marie Haccandy, à Paris La Défense et à Lille. Étudiant en <strong>MSc Data Management, IA &amp; Stratégie Financière à l'INSEEC</strong> et titulaire du <strong>titre RNCP Développeur en Intelligence Artificielle</strong>, je mets la data au service de la finance.</p>
+          <p>Mon terrain : l'analyse financière, le suivi de la rentabilité et de la performance, les reportings et les tableaux de bord (Excel, Power BI), les requêtes SQL et l'automatisation en Python.</p>
+          <p>Je recherche une <strong>alternance ou un stage en contrôle de gestion, FP&amp;A, analyse financière, risques ou finance de marché</strong>, pour fiabiliser les chiffres, accélérer les reportings et éclairer la décision.</p>
           <div class="about-stats">
             <div class="stat reveal">
               <span class="stat-num">3+</span>
@@ -133,66 +164,109 @@
         </div>
         <div class="artwork-container reveal">
           <div class="artwork-frame">
-            <img src="image/devant-lordi.jpg" alt="L'atelier" class="artwork-img" />
+            <img src="image/devant-lordi.jpg" alt="Illustration de Joseph Haccandy travaillant devant son ordinateur" class="artwork-img" loading="lazy" />
             <div class="artwork-overlay"><span>L'atelier · 2024</span></div>
           </div>
-          <div class="artwork-meta">Illustration — L'architecte à l'œuvre</div>
+          <div class="artwork-meta">Illustration : l'architecte à l'œuvre</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ══════════════════════════════════════════════
-       EXPÉRIENCE · ACTE II  — symbole : Kpakpato (oiseau/sankofa)
+       EXPÉRIENCE · ACTE II, symbole : Kpakpato (oiseau/sankofa)
   ═══════════════════════════════════════════════════ -->
   <section id="experience" class="section-dark">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/kpakpato.png'); opacity:.025; background-size:90px 90px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/kpakpato.png'); opacity:.025; background-size:90px 90px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">II</div>
+        <div class="act-number" aria-hidden="true">II</div>
         <div>
           <div class="section-label">
-            <img src="image/kpakpato.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/kpakpato.png" class="adinkra-icon" alt="" />
             Parcours
           </div>
           <h2 class="section-title">Les <span class="accent">Batailles</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"On ne devient pas ce qu'on est sans affronter quelque chose. Voici les arènes où il s'est forgé."</p>
+      <p class="chapter-quote reveal">« On ne devient pas ce qu'on est sans affronter quelque chose. Voici les arènes où il s'est forgé. »</p>
       <div class="timeline">
 
         <div class="timeline-item reveal">
           <div class="tl-marker">
-            <div class="tl-icon"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z" stroke="currentColor" stroke-width="1.8"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" stroke="currentColor" stroke-width="1.8"/></svg></div>
             <div class="tl-line"></div>
           </div>
           <div class="tl-content">
-            <div class="tl-date">Juin – Août 2025</div>
-            <h3 class="tl-title">Stagiaire Data Science</h3>
-            <div class="tl-company">CIFOR-ICRAF · Côte d'Ivoire</div>
-            <p class="tl-desc">Nettoyage et structuration de données forestières et agricoles à grande échelle. Développement d'une application de visualisation interactive avec Streamlit. Optimisation des processus d'analyse décisionnelle pour les équipes terrain.</p>
-            <div class="tl-tags"><span>Python</span><span>Streamlit</span><span>Pandas</span><span>Data Viz</span></div>
+            <div class="tl-date">Mai – Sept. 2026 · 5 mois</div>
+            <h3 class="tl-title">Développeur Data / No-Code, stagiaire</h3>
+            <div class="tl-company">Coconocode</div>
+            <ul class="tl-list">
+              <li>Automatisation de processus et de reportings métier (n8n, API) : suppression de saisies manuelles et fiabilisation des données.</li>
+              <li>Conception d'outils de gestion sur mesure avec base de données structurée (Airtable, JavaScript).</li>
+            </ul>
+            <div class="tl-tags"><span>n8n</span><span>API</span><span>Airtable</span><span>JavaScript</span></div>
           </div>
         </div>
 
         <div class="timeline-item reveal">
           <div class="tl-marker">
-            <div class="tl-icon"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z" stroke="currentColor" stroke-width="1.8"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="22"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" stroke="currentColor" stroke-width="1.8"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3" stroke="currentColor" stroke-width="1.8"/></svg></div>
             <div class="tl-line"></div>
           </div>
           <div class="tl-content">
-            <div class="tl-date">2022 – 2023</div>
-            <h3 class="tl-title">Auto-entrepreneur</h3>
-            <div class="tl-company">Vente de produits imprimés personnalisés</div>
-            <p class="tl-desc">Gestion complète d'une activité e-commerce en autonomie : conception des produits, production, gestion de la relation client, logistique et suivi des ventes.</p>
-            <div class="tl-tags"><span>E-commerce</span><span>Gestion projet</span><span>Relation client</span></div>
+            <div class="tl-date">Fév. – Avr. 2026 · 3 mois</div>
+            <h3 class="tl-title">Développeur Data / IA, stagiaire</h3>
+            <div class="tl-company">CIFOR-ICRAF</div>
+            <ul class="tl-list">
+              <li>Pipeline de données automatisé : collecte via API, contrôles qualité, stockage SQL (PostgreSQL), mis en production.</li>
+              <li>Analyse comparative de deux fournisseurs : indicateurs d'erreur (MAE, RMSE), scoring pondéré, test statistique et recommandation chiffrée.</li>
+              <li>Tableaux de bord de suivi des indicateurs pour la décision (Dash, Grafana).</li>
+            </ul>
+            <div class="tl-tags"><span>API</span><span>PostgreSQL</span><span>MAE / RMSE</span><span>Test statistique</span><span>Dash</span><span>Grafana</span></div>
           </div>
         </div>
 
         <div class="timeline-item reveal">
           <div class="tl-marker">
-            <div class="tl-icon"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="1.8"/><polyline points="9 22 9 12 15 12 15 22" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="22"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" stroke="currentColor" stroke-width="1.8"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-date">Mai – Août 2025 · 4 mois</div>
+            <h3 class="tl-title">Développeur Data / IA, stagiaire</h3>
+            <div class="tl-company">CIFOR-ICRAF</div>
+            <ul class="tl-list">
+              <li>Nettoyage et fiabilisation de bases de données.</li>
+              <li>Modèles prédictifs (machine learning) et application Streamlit d'aide à la décision.</li>
+            </ul>
+            <div class="tl-tags"><span>Machine learning</span><span>Streamlit</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item tl-featured reveal" id="exp-santa">
+          <div class="tl-marker">
+            <div class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M8 16v-4M13 16V8M18 16v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-date">2020 – 2022 · 30 mois</div>
+            <div class="tl-flag">Pilotage financier</div>
+            <h3 class="tl-title">Auto-entrepreneur, e-commerce, gestion et pilotage financier</h3>
+            <div class="tl-company">Santa-Shop</div>
+            <ul class="tl-list">
+              <li>Pilotage financier complet sur Excel : chiffre d'affaires, coûts, marges et rentabilité par produit.</li>
+              <li>Tableaux de bord mensuels de performance (tableaux croisés dynamiques, graphiques) pour arbitrer l'offre et les dépenses.</li>
+              <li>Analyse des ventes et des marges pour optimiser le mix produit et maximiser la rentabilité.</li>
+            </ul>
+            <div class="tl-tags"><span>Excel</span><span>Tableaux croisés dynamiques</span><span>Marges</span><span>Rentabilité</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="tl-marker">
+            <div class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="22"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="1.8"/><polyline points="9 22 9 12 15 12 15 22" stroke="currentColor" stroke-width="1.8"/></svg></div>
           </div>
           <div class="tl-content">
             <div class="tl-date">2020</div>
@@ -208,46 +282,106 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       PROJETS · ACTE III — symbole : Mami-wata
+       PROJETS · ACTE III, symbole : Mami-wata
   ═══════════════════════════════════════════════════ -->
   <section id="projets">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/Mami-wata.png'); opacity:.024; background-size:85px 85px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/Mami-wata.png'); opacity:.024; background-size:85px 85px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">III</div>
+        <div class="act-number" aria-hidden="true">III</div>
         <div>
           <div class="section-label">
-            <img src="image/Mami-wata.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/Mami-wata.png" class="adinkra-icon" alt="" />
             Projets
           </div>
           <h2 class="section-title">Les <span class="accent">Conquêtes</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"Entre deux batailles, il construit. Agents IA, jeux, outils : ce qu'il a bâti de ses propres mains."</p>
-      <p class="flip-instruction reveal">Touchez une bulle pour découvrir le projet ↓</p>
+      <p class="chapter-quote reveal">« Entre deux batailles, il construit. Agents IA, jeux, outils : ce qu'il a bâti de ses propres mains. »</p>
+      <p class="flip-instruction reveal">Touchez une bulle pour ouvrir la fiche du projet ↓</p>
 
       <div class="bubbles reveal" role="group" aria-label="Projets">
-        <button class="bubble active" style="--i:0" aria-controls="pd-lex" aria-pressed="true">
+        <button type="button" class="bubble bubble-featured active" style="--i:0" aria-controls="pd-agent" aria-expanded="true">
+          <span class="bubble-name">Agent IA d'analyse de rapports annuels</span><span class="bubble-kind">En cours</span>
+        </button>
+        <span class="bubble-break" aria-hidden="true"></span>
+        <button type="button" class="bubble" style="--i:1" aria-controls="pd-obrail" aria-expanded="false">
+          <span class="bubble-name">ObRail Europe</span><span class="bubble-kind">Équipe de 4</span>
+        </button>
+        <button type="button" class="bubble" style="--i:2" aria-controls="pd-ventes" aria-expanded="false">
+          <span class="bubble-name">Tableau de bord des ventes</span><span class="bubble-kind">Power BI</span>
+        </button>
+        <button type="button" class="bubble" style="--i:3" aria-controls="pd-house" aria-expanded="false">
+          <span class="bubble-name">House Price</span><span class="bubble-kind">Régression</span>
+        </button>
+        <button type="button" class="bubble" style="--i:4" aria-controls="pd-lex" aria-expanded="false">
           <span class="bubble-name">Lex Personae</span><span class="bubble-kind">Agent IA</span>
         </button>
-        <button class="bubble" style="--i:1" aria-controls="pd-goli" aria-pressed="false">
-          <span class="bubble-name">Goli</span><span class="bubble-kind">Jeu en ligne</span>
-        </button>
-        <button class="bubble" style="--i:2" aria-controls="pd-spotjob" aria-pressed="false">
-          <span class="bubble-name">SpotJob</span><span class="bubble-kind">Bot emploi</span>
-        </button>
-        <button class="bubble" style="--i:3" aria-controls="pd-verbatim" aria-pressed="false">
+        <button type="button" class="bubble" style="--i:5" aria-controls="pd-verbatim" aria-expanded="false">
           <span class="bubble-name">Verbatim</span><span class="bubble-kind">IA · Avis clients</span>
         </button>
-        <button class="bubble" style="--i:4" aria-controls="pd-house" aria-pressed="false">
-          <span class="bubble-name">House Price</span><span class="bubble-kind">Machine learning</span>
+        <button type="button" class="bubble" style="--i:6" aria-controls="pd-spotjob" aria-expanded="false">
+          <span class="bubble-name">SpotJob</span><span class="bubble-kind">Bot emploi</span>
+        </button>
+        <button type="button" class="bubble" style="--i:7" aria-controls="pd-goli" aria-expanded="false">
+          <span class="bubble-name">Goli</span><span class="bubble-kind">Jeu en ligne</span>
         </button>
       </div>
 
       <div class="project-stage">
 
-        <article class="project-detail active" id="pd-lex">
+        <article class="project-detail active" id="pd-agent">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche Agent IA d'analyse de rapports annuels"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Agent IA · En cours</div>
+          <h3 class="pd-title">Agent IA d'analyse de rapports annuels</h3>
+          <p class="pd-pitch">Extraction et synthèse automatiques des données financières clés des rapports annuels de sociétés cotées, pour accélérer l'analyse et les benchmarks.</p>
+          <div class="pd-skills">
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>LLM</span></div></div>
+          </div>
+          <p class="pc-note">Projet en cours · pas encore de démo en ligne.</p>
+        </article>
+
+        <article class="project-detail" id="pd-obrail">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche ObRail Europe"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Modèle prédictif · Équipe de 4, méthode Agile</div>
+          <h3 class="pd-title">ObRail Europe</h3>
+          <p class="pd-pitch">Modèle prédictif (XGBoost), ETL Talend et tableau de bord de restitution aux décideurs ; analyse d'explicabilité des résultats (SHAP).</p>
+          <div class="pd-skills">
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>XGBoost</span><span>Talend</span><span>SHAP</span><span>Tableau de bord</span></div></div>
+            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Travail en équipe</span><span class="soft-tag">Méthode Agile</span></div></div>
+          </div>
+        </article>
+
+        <article class="project-detail" id="pd-ventes">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche Tableau de bord des ventes"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Power BI · Reporting</div>
+          <h3 class="pd-title">Tableau de bord des ventes</h3>
+          <p class="pd-pitch">Profit total, panier moyen, coûts par mois, chiffre d'affaires par trimestre, analyses produits, clients et magasins.</p>
+          <div class="pd-skills">
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Power BI</span></div></div>
+          </div>
+          <div class="pc-links">
+            <a href="https://github.com/h3joseph/ventes-chocolat" target="_blank" rel="noopener" class="pc-link primary">Code sur GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-detail" id="pd-house">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche House Price"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Machine learning · Régression</div>
+          <h3 class="pd-title">House Price Predict</h3>
+          <p class="pd-pitch">Combien vaut vraiment cette maison ? À partir de ses caractéristiques (surface, quartier, année de construction…), ce modèle de machine learning estime son prix de vente. Le projet sert aussi de tutoriel : du nettoyage des données à l'évaluation du modèle, chaque étape est expliquée simplement.</p>
+          <div class="pd-skills">
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>EDA</span><span>Feature engineering</span><span>RMSE / R²</span></div></div>
+            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Curiosité</span><span class="soft-tag">Rigueur méthodologique</span><span class="soft-tag">Pédagogie</span><span class="soft-tag">Esprit de synthèse</span></div></div>
+          </div>
+          <div class="pc-links">
+            <a href="https://github.com/h3joseph/HOUSE-PRICE-PREDICT" target="_blank" rel="noopener" class="pc-link primary">Code sur GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-detail" id="pd-lex">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche Lex Personae"><span aria-hidden="true">×</span> Fermer</button>
           <div class="pd-kind">Agent IA · Conformité</div>
           <h3 class="pd-title">Lex Personae</h3>
           <p class="pd-pitch">IA Act, RGPD : des centaines de pages que les PME n'ont pas le temps de lire. Lex Personae les lit pour elles. Vous posez votre question avec vos mots, l'assistant répond en citant l'article exact. Moins d'incertitude juridique, plus de décisions prises en confiance.</p>
@@ -261,31 +395,8 @@
           <p class="pc-note">La démo met environ une minute à se réveiller si personne ne l'a ouverte récemment.</p>
         </article>
 
-        <article class="project-detail" id="pd-goli">
-          <div class="pd-kind">Game dev · Multijoueur temps réel</div>
-          <h3 class="pd-title">Goli</h3>
-          <p class="pd-pitch">Un loup-garou en ligne qui raconte une histoire : celle du Goli, le masque protecteur des Akans et des Baoulé. Rôles, destins, nuits de complots et jours de débats. Chacun joue depuis son téléphone, en direct. Une façon de faire vivre la culture ivoirienne le temps d'une partie entre amis.</p>
-          <div class="pd-skills">
-            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>FastAPI</span><span>Socket.IO</span><span>POO</span><span>HTML/CSS/JS</span><span>Fly.io</span></div></div>
-            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Créativité</span><span class="soft-tag">Storytelling</span><span class="soft-tag">Game design</span><span class="soft-tag">Sens du détail</span></div></div>
-          </div>
-          <div class="pc-links">
-            <a href="https://goli-village.fly.dev/" target="_blank" rel="noopener" class="pc-link primary">Jouer maintenant ↗</a>
-          </div>
-        </article>
-
-        <article class="project-detail" id="pd-spotjob">
-          <div class="pd-kind">Automatisation · Bot Telegram</div>
-          <h3 class="pd-title">SpotJob</h3>
-          <p class="pd-pitch">Chercher un emploi, c'est rafraîchir les mêmes sites tous les jours. SpotJob le fait à votre place : il repère les offres France Travail qui correspondent à votre ville, vos mots-clés et votre contrat, puis vous les envoie sur Telegram trois fois par jour. Une appli mobile suit vos candidatures. Vous ne ratez plus une offre.</p>
-          <div class="pd-skills">
-            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>API France Travail</span><span>Scraping</span><span>Bot Telegram</span><span>PWA</span><span>Render</span></div></div>
-            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Sens produit</span><span class="soft-tag">Empathie utilisateur</span><span class="soft-tag">Persévérance</span><span class="soft-tag">Organisation</span></div></div>
-          </div>
-          <p class="pc-note">Projet privé · démonstration sur demande.</p>
-        </article>
-
         <article class="project-detail" id="pd-verbatim">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche Verbatim"><span aria-hidden="true">×</span> Fermer</button>
           <div class="pd-kind">IA hybride · Analyse d'avis</div>
           <h3 class="pd-title">Verbatim</h3>
           <p class="pd-pitch">Des centaines d'avis clients, et aucune idée de quoi en faire ? Verbatim les lit tous en quelques minutes : sentiment, points forts, points à améliorer, puis un plan d'action priorisé que vous pouvez discuter avec l'IA. Pour un hôtel, un restaurant ou un commerce, la voix du client devient une liste de décisions.</p>
@@ -299,16 +410,29 @@
           </div>
         </article>
 
-        <article class="project-detail" id="pd-house">
-          <div class="pd-kind">Machine learning · Régression</div>
-          <h3 class="pd-title">House Price Predict</h3>
-          <p class="pd-pitch">Combien vaut vraiment cette maison ? À partir de ses caractéristiques (surface, quartier, année de construction…), ce modèle de machine learning estime son prix de vente. Le projet sert aussi de tutoriel : du nettoyage des données à l'évaluation du modèle, chaque étape est expliquée simplement.</p>
+        <article class="project-detail" id="pd-spotjob">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche SpotJob"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Automatisation · Bot Telegram</div>
+          <h3 class="pd-title">SpotJob</h3>
+          <p class="pd-pitch">Chercher un emploi, c'est rafraîchir les mêmes sites tous les jours. SpotJob le fait à votre place : il repère les offres France Travail qui correspondent à votre ville, vos mots-clés et votre contrat, puis vous les envoie sur Telegram trois fois par jour. Une appli mobile suit vos candidatures. Vous ne ratez plus une offre.</p>
           <div class="pd-skills">
-            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>EDA</span><span>Feature engineering</span><span>RMSE / R²</span></div></div>
-            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Curiosité</span><span class="soft-tag">Rigueur méthodologique</span><span class="soft-tag">Pédagogie</span><span class="soft-tag">Esprit de synthèse</span></div></div>
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>API France Travail</span><span>Scraping</span><span>Bot Telegram</span><span>PWA</span><span>Render</span></div></div>
+            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Sens produit</span><span class="soft-tag">Empathie utilisateur</span><span class="soft-tag">Persévérance</span><span class="soft-tag">Organisation</span></div></div>
+          </div>
+          <p class="pc-note">Projet privé · démonstration sur demande.</p>
+        </article>
+
+        <article class="project-detail" id="pd-goli">
+          <button type="button" class="pd-close" aria-label="Fermer la fiche Goli"><span aria-hidden="true">×</span> Fermer</button>
+          <div class="pd-kind">Game dev · Multijoueur temps réel</div>
+          <h3 class="pd-title">Goli</h3>
+          <p class="pd-pitch">Un loup-garou en ligne qui raconte une histoire : celle du Goli, le masque protecteur des Akans et des Baoulé. Rôles, destins, nuits de complots et jours de débats. Chacun joue depuis son téléphone, en direct. Une façon de faire vivre la culture ivoirienne le temps d'une partie entre amis.</p>
+          <div class="pd-skills">
+            <div><p class="pd-skills-title">Compétences techniques</p><div class="tl-tags"><span>Python</span><span>FastAPI</span><span>Socket.IO</span><span>POO</span><span>HTML/CSS/JS</span><span>Fly.io</span></div></div>
+            <div><p class="pd-skills-title">Compétences humaines</p><div class="soft-skills"><span class="soft-tag">Créativité</span><span class="soft-tag">Storytelling</span><span class="soft-tag">Game design</span><span class="soft-tag">Sens du détail</span></div></div>
           </div>
           <div class="pc-links">
-            <a href="https://github.com/h3joseph/HOUSE-PRICE-PREDICT" target="_blank" rel="noopener" class="pc-link primary">Code sur GitHub ↗</a>
+            <a href="https://goli-village.fly.dev/" target="_blank" rel="noopener" class="pc-link primary">Jouer maintenant ↗</a>
           </div>
         </article>
 
@@ -317,82 +441,105 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       FORMATION · ACTE IV — symbole : Nzara
+       FORMATION · ACTE IV, symbole : Nzara
   ═══════════════════════════════════════════════════ -->
   <section id="formation" class="section-dark">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/nzara.png'); opacity:.026; background-size:75px 75px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/nzara.png'); opacity:.026; background-size:75px 75px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">IV</div>
+        <div class="act-number" aria-hidden="true">IV</div>
         <div>
           <div class="section-label">
-            <img src="image/nzara.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/nzara.png" class="adinkra-icon" alt="" />
             Études
           </div>
           <h2 class="section-title">La <span class="accent">Forge</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"On ne forge pas une lame sans feu. Chaque diplôme est une clé — mais c'est la curiosité qui ouvre les vraies portes."</p>
-      <p class="flip-instruction reveal">Survolez les cartes pour les retourner ↗</p>
+      <p class="chapter-quote reveal">« On ne forge pas une lame sans feu. Chaque diplôme est une clé, mais c'est la curiosité qui ouvre les vraies portes. »</p>
+      <p class="flip-instruction reveal">Survolez, touchez ou sélectionnez une carte pour la retourner ↗</p>
       <div class="formation-grid">
 
-        <div class="flip-card reveal" data-delay="0">
+        <div class="flip-card flip-card-featured reveal" data-delay="0" tabindex="0" role="group" aria-label="MSc INSEEC, carte à retourner pour voir les matières">
           <div class="flip-inner">
             <div class="flip-front">
-              <div class="fc-year">2025 – en cours</div>
+              <div class="fc-year">2026 – 2028</div>
               <div class="fc-badge current">En cours</div>
-              <div class="fc-icon"><svg viewBox="0 0 24 24" fill="none" width="30"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 12v5c3 3 9 3 12 0v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-              <h3>Bachelor Ingénierie IA</h3>
-              <p class="fc-school">EPSI Lille</p>
-              <p class="fc-desc">ETL, modélisation de données, pipelines IA.</p>
-              <span class="flip-hint">Retourner →</span>
+              <div class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="30"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M8 16v-4M13 16V8M18 16v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <h3>MSc Data Management, IA &amp; Stratégie Financière</h3>
+              <p class="fc-school">INSEEC, Paris La Défense</p>
+              <p class="fc-desc">Titre RNCP 40177 Expert en stratégie financière, niveau 7.</p>
+              <span class="flip-hint" aria-hidden="true">Retourner →</span>
             </div>
             <div class="flip-back">
-              <p class="flip-back-title">Ce que j'y apprends</p>
+              <p class="flip-back-title">Matières</p>
               <ul class="flip-list">
-                <li>Pipelines ETL & modélisation</li>
-                <li>Machine Learning en production</li>
-                <li>Architecture data moderne</li>
-                <li>Applications IA déployées</li>
+                <li>Marchés de capitaux et dérivés</li>
+                <li>Comptabilité bancaire</li>
+                <li>Mathématiques financières</li>
+                <li>Économétrie</li>
+                <li>Python, SQL, Spark</li>
+                <li>Power BI, machine learning</li>
               </ul>
-              <span class="flip-back-badge">En cours · EPSI Lille</span>
+              <span class="flip-back-badge">En cours · INSEEC</span>
             </div>
           </div>
         </div>
 
-        <div class="flip-card reveal" data-delay="100">
+        <div class="flip-card reveal" data-delay="100" tabindex="0" role="group" aria-label="Titre RNCP EPSI, carte à retourner">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="fc-year">2025 – 2026</div>
+              <div class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="30"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 12v5c3 3 9 3 12 0v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <h3>Titre RNCP 37827 Développeur en Intelligence Artificielle</h3>
+              <p class="fc-school">EPSI, Lille</p>
+              <p class="fc-desc">Niveau 6, obtenu.</p>
+              <span class="flip-hint" aria-hidden="true">Retourner →</span>
+            </div>
+            <div class="flip-back">
+              <p class="flip-back-title">Le titre</p>
+              <ul class="flip-list">
+                <li>Titre RNCP 37827</li>
+                <li>Développeur en Intelligence Artificielle</li>
+                <li>Niveau 6</li>
+              </ul>
+              <span class="flip-back-badge">Obtenu · EPSI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card reveal" data-delay="200" tabindex="0" role="group" aria-label="Bachelor IA School, carte à retourner">
           <div class="flip-inner">
             <div class="flip-front">
               <div class="fc-year">2023 – 2025</div>
-              <div class="fc-icon"><svg viewBox="0 0 24 24" fill="none" width="30"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-              <h3>Bachelor Gestion Projet IA & Data</h3>
-              <p class="fc-school">IA School</p>
-              <p class="fc-desc">ML, feature engineering, gestion de projets data.</p>
-              <span class="flip-hint">Retourner →</span>
+              <div class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="30"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <h3>Bachelor Gestion de Projet IA &amp; Data</h3>
+              <p class="fc-school">IA School, Lille</p>
+              <p class="fc-desc">Analyse de données, BI, finance.</p>
+              <span class="flip-hint" aria-hidden="true">Retourner →</span>
             </div>
             <div class="flip-back">
-              <p class="flip-back-title">Compétences acquises</p>
+              <p class="flip-back-title">Au programme</p>
               <ul class="flip-list">
-                <li>Machine learning & feature engineering</li>
-                <li>Gestion de projets data</li>
-                <li>Visualisation & analyse</li>
-                <li>Méthodes agiles</li>
+                <li>Analyse de données</li>
+                <li>BI</li>
+                <li>Finance</li>
               </ul>
               <span class="flip-back-badge">Obtenu · IA School</span>
             </div>
           </div>
         </div>
 
-        <div class="flip-card reveal" data-delay="200">
+        <div class="flip-card reveal" data-delay="300" tabindex="0" role="group" aria-label="Immersion anglophone au Ghana, carte à retourner">
           <div class="flip-inner">
             <div class="flip-front">
               <div class="fc-year">2022</div>
-              <div class="fc-icon"><svg viewBox="0 0 24 24" fill="none" width="30"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="currentColor" stroke-width="1.8"/></svg></div>
+              <div class="fc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="30"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="currentColor" stroke-width="1.8"/></svg></div>
               <h3>Immersion anglophone</h3>
               <p class="fc-school">Ghana</p>
               <p class="fc-desc">Immersion totale en anglais. Niveau B1 acquis.</p>
-              <span class="flip-hint">Retourner →</span>
+              <span class="flip-hint" aria-hidden="true">Retourner →</span>
             </div>
             <div class="flip-back">
               <p class="flip-back-title">L'expérience Ghana</p>
@@ -412,110 +559,52 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       COMPÉTENCES · ACTE V — symbole : Traitre
+       COMPÉTENCES · ACTE V, symbole : Traitre
   ═══════════════════════════════════════════════════ -->
   <section id="skills">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/traitre.png'); opacity:.022; background-size:85px 85px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/traitre.png'); opacity:.022; background-size:85px 85px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">V</div>
+        <div class="act-number" aria-hidden="true">V</div>
         <div>
           <div class="section-label">
-            <img src="image/traitre.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/traitre.png" class="adinkra-icon" alt="" />
             Expertise
           </div>
           <h2 class="section-title">L'<span class="accent">Arsenal</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"Donnez-lui des données brutes — il en fera une histoire. Donnez-lui un problème — il en fera une solution."</p>
-      <p class="drag-instruction reveal">← Glisse pour explorer chaque arme forgée →</p>
-    </div>
-
-    <div class="skills-carousel-wrapper">
-      <div class="skills-carousel" id="skills-carousel">
-
-        <div class="skcard cat-data reveal" data-delay="0">
-          <div class="skcard-cat">Langages</div>
-          <div class="skcard-name">Python</div>
-          <div class="skcard-years-display"><span class="skcard-num">3</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Usage régulier</div>
+      <p class="chapter-quote reveal">« Donnez-lui des données brutes : il en fera une histoire. Donnez-lui un problème : il en fera une solution. »</p>
+      <div class="arsenal-grid">
+        <div class="arsenal-card arsenal-featured reveal" data-delay="0">
+          <h3 class="arsenal-name">Finance</h3>
+          <ul class="arsenal-list"><li>Analyse financière</li><li>Lecture des états financiers</li><li>Suivi de rentabilité et de marges</li><li>Reporting</li><li>Indicateurs de performance</li><li>Benchmarks</li></ul>
         </div>
-
-        <div class="skcard cat-data reveal" data-delay="80">
-          <div class="skcard-cat">Langages</div>
-          <div class="skcard-name">SQL</div>
-          <div class="skcard-years-display"><span class="skcard-num">3</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Usage régulier</div>
+        <div class="arsenal-card reveal" data-delay="80">
+          <h3 class="arsenal-name">Excel</h3>
+          <ul class="arsenal-list"><li>Tableaux croisés dynamiques</li><li>Tableaux de bord</li><li>Formules de recherche et d'agrégation</li></ul>
         </div>
-
-        <div class="skcard cat-data reveal" data-delay="160">
-          <div class="skcard-cat">Langages</div>
-          <div class="skcard-name">Java</div>
-          <div class="skcard-years-display"><span class="skcard-num">1</span><span class="skcard-unit">an</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Notions de base</div>
+        <div class="arsenal-card reveal" data-delay="160">
+          <h3 class="arsenal-name">BI et reporting</h3>
+          <ul class="arsenal-list"><li>Power BI</li><li>Dash</li><li>Grafana</li><li>Data visualisation</li></ul>
         </div>
-
-        <div class="skcard cat-outils reveal" data-delay="240">
-          <div class="skcard-cat">Outils</div>
-          <div class="skcard-name">Excel</div>
-          <div class="skcard-years-display"><span class="skcard-num">5</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span></div>
-          <div class="skcard-level">Maîtrise</div>
+        <div class="arsenal-card reveal" data-delay="240">
+          <h3 class="arsenal-name">Data</h3>
+          <ul class="arsenal-list"><li>SQL (PostgreSQL)</li><li>Python (Pandas, NumPy)</li><li>ETL (Talend)</li><li>Contrôle qualité des données</li></ul>
         </div>
-
-        <div class="skcard cat-outils reveal" data-delay="320">
-          <div class="skcard-cat">Outils</div>
-          <div class="skcard-name">Power BI</div>
-          <div class="skcard-years-display"><span class="skcard-num">3</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Usage régulier</div>
+        <div class="arsenal-card reveal" data-delay="320">
+          <h3 class="arsenal-name">Modélisation et IA</h3>
+          <ul class="arsenal-list"><li>Économétrie</li><li>Machine learning (scikit-learn, XGBoost)</li><li>LLM</li><li>Automatisation (n8n)</li></ul>
         </div>
-
-        <div class="skcard cat-outils reveal" data-delay="400">
-          <div class="skcard-cat">ETL</div>
-          <div class="skcard-name">Talend</div>
-          <div class="skcard-years-display"><span class="skcard-num">2</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Pratique courante</div>
-        </div>
-
-        <div class="skcard cat-dev reveal" data-delay="0">
-          <div class="skcard-cat">Développement</div>
-          <div class="skcard-name">HTML / CSS / JS</div>
-          <div class="skcard-years-display"><span class="skcard-num">5</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span><span class="skdot on"></span></div>
-          <div class="skcard-level">Maîtrise</div>
-        </div>
-
-        <div class="skcard cat-dev reveal" data-delay="80">
-          <div class="skcard-cat">Développement</div>
-          <div class="skcard-name">Streamlit</div>
-          <div class="skcard-years-display"><span class="skcard-num">2</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Pratique courante</div>
-        </div>
-
-        <div class="skcard cat-dev reveal" data-delay="160">
-          <div class="skcard-cat">Visualisation</div>
-          <div class="skcard-name">Matplotlib</div>
-          <div class="skcard-years-display"><span class="skcard-num">2</span><span class="skcard-unit">ans</span></div>
-          <div class="skcard-dots"><span class="skdot on"></span><span class="skdot on"></span><span class="skdot"></span><span class="skdot"></span><span class="skdot"></span></div>
-          <div class="skcard-level">Pratique courante</div>
-        </div>
-
       </div>
-      <div class="carousel-track-bar"><div class="carousel-track-fill" id="skills-fill"></div></div>
     </div>
 
     <div class="container">
       <div class="skills-bottom reveal">
         <div class="soft-skills-block">
           <div class="sg-header">
-            <div class="sg-icon"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div class="sg-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <span>Savoir-faire</span>
           </div>
           <div class="soft-skills">
@@ -540,33 +629,33 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       LOISIRS · ACTE VI — Carousel
+       LOISIRS · ACTE VI, carrousel
   ═══════════════════════════════════════════════════ -->
   <section id="loisirs" class="section-dark">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/villageois.png'); opacity:.02; background-size:65px 65px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/villageois.png'); opacity:.02; background-size:65px 65px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number">VI</div>
+        <div class="act-number" aria-hidden="true">VI</div>
         <div>
           <div class="section-label">
-            <img src="image/villageois.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/villageois.png" class="adinkra-icon" alt="" />
             En dehors du travail
           </div>
           <h2 class="section-title">L'<span class="accent">Âme</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"Car il y a toujours plus à découvrir que ce qu'un CV peut contenir. Voici ce qui bat sous la surface."</p>
+      <p class="chapter-quote reveal">« Car il y a toujours plus à découvrir que ce qu'un CV peut contenir. Voici ce qui bat sous la surface. »</p>
       <p class="drag-instruction reveal">← Glisse pour explorer mes univers →</p>
     </div>
 
     <div class="loisirs-carousel-wrapper">
-      <div class="loisirs-carousel" id="loisirs-carousel">
+      <div class="loisirs-carousel" id="loisirs-carousel" tabindex="0" role="group" aria-label="Centres d'intérêt, faire défiler horizontalement">
 
         <div class="lcard reveal" data-delay="0">
           <div class="lcard-top" style="--c1:#6B1515;--c2:#C0392B">
             <div class="lcard-badge">SPORT</div>
-            <img src="image/basket.png" alt="Basket" class="lcard-img pixelart" />
+            <img src="image/basket.png" alt="Basket" loading="lazy" class="lcard-img pixelart" />
             <div class="lcard-shine"></div>
           </div>
           <div class="lcard-bottom">
@@ -579,7 +668,7 @@
         <div class="lcard reveal" data-delay="80">
           <div class="lcard-top" style="--c1:#0A3D1A;--c2:#1C6038">
             <div class="lcard-badge">SPORT</div>
-            <img src="image/tennis.png" alt="Tennis" class="lcard-img pixelart" />
+            <img src="image/tennis.png" alt="Tennis" loading="lazy" class="lcard-img pixelart" />
             <div class="lcard-shine"></div>
           </div>
           <div class="lcard-bottom">
@@ -592,7 +681,7 @@
         <div class="lcard reveal" data-delay="160">
           <div class="lcard-top lcard-top-light" style="--c1:#f3e8ff;--c2:#e9d5ff">
             <div class="lcard-badge lcard-badge-dark">CULTURE</div>
-            <img src="image/livre.png" alt="Livre" class="lcard-img pixelart lcard-img-multiply" />
+            <img src="image/livre.png" alt="Livre" loading="lazy" class="lcard-img pixelart lcard-img-multiply" />
             <div class="lcard-shine"></div>
           </div>
           <div class="lcard-bottom">
@@ -605,7 +694,7 @@
         <div class="lcard reveal" data-delay="240">
           <div class="lcard-top" style="--c1:#0D0A2E;--c2:#2D1B6E">
             <div class="lcard-badge">GEEK ★</div>
-            <img src="image/loukario.png" alt="Loukario" class="lcard-img lcard-img-pokemon" />
+            <img src="image/loukario.png" alt="Loukario" loading="lazy" class="lcard-img lcard-img-pokemon" />
             <div class="lcard-shine"></div>
           </div>
           <div class="lcard-bottom">
@@ -647,75 +736,81 @@
   </section>
 
   <!-- ══════════════════════════════════════════════
-       CONTACT · ÉPILOGUE — symbole : Mami Wata
+       CONTACT · ÉPILOGUE, symbole : Mami Wata
   ═══════════════════════════════════════════════════ -->
   <section id="contact">
-    <div class="adinkra-bg-pattern" style="background-image:url('image/Mami-wata.png'); opacity:.025; background-size:90px 90px;"></div>
+    <div class="adinkra-bg-pattern" aria-hidden="true" style="background-image:url('image/Mami-wata.png'); opacity:.025; background-size:90px 90px;"></div>
     <div class="container">
       <div class="act-header reveal">
-        <div class="act-number epilogue-mark">Ép.</div>
+        <div class="act-number epilogue-mark" aria-hidden="true">Ép.</div>
         <div>
           <div class="section-label">
-            <img src="image/Mami-wata.png" class="adinkra-icon" aria-hidden="true" />
+            <img src="image/Mami-wata.png" class="adinkra-icon" alt="" />
             Parlons-nous
           </div>
           <h2 class="section-title">La <span class="accent">Rencontre</span></h2>
           <div class="kente-line"></div>
         </div>
       </div>
-      <p class="chapter-quote reveal">"L'histoire ne s'arrête pas ici. Elle commence là où vous tendez la main. Chaque grande rencontre est le premier mot d'un nouveau chapitre."</p>
+      <p class="chapter-quote reveal">« L'histoire ne s'arrête pas ici. Elle commence là où vous tendez la main. Chaque grande rencontre est le premier mot d'un nouveau chapitre. »</p>
       <div class="contact-layout">
 
         <div class="contact-info reveal">
-          <p class="contact-intro">Disponible pour une <strong>alternance</strong> ou un <strong>stage</strong> en développement IA & Data. La prochaine page de cette histoire vous appartient.</p>
+          <p class="contact-intro">Disponible pour une <strong>alternance de 24 mois</strong> (1 semaine école / 3 semaines entreprise) immédiatement, ou un <strong>stage de 6 mois</strong> dès janvier 2027, en contrôle de gestion, FP&amp;A, analyse financière, risques ou finance de marché. La prochaine page de cette histoire vous appartient.</p>
           <div class="contact-items">
             <a href="mailto:josephhaccandy@gmail.com" class="contact-item">
-              <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.8"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.8"/></svg></div>
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.8"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.8"/></svg></div>
               <div><div class="ci-label">Email</div><div class="ci-val">josephhaccandy@gmail.com</div></div>
             </a>
-            <a href="tel:0767623641" class="contact-item">
-              <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.95 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.86 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <a href="tel:+33767623641" class="contact-item">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.95 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.86 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8"/></svg></div>
               <div><div class="ci-label">Téléphone</div><div class="ci-val">07 67 62 36 41</div></div>
             </a>
-            <a href="https://linkedin.com/in/joseph-haccandy" target="_blank" class="contact-item">
-              <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.8"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <a href="https://linkedin.com/in/joseph-haccandy" target="_blank" rel="noopener" class="contact-item">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.8"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg></div>
               <div><div class="ci-label">LinkedIn</div><div class="ci-val">joseph-haccandy</div></div>
             </a>
-            <a href="https://github.com/h3joseph" target="_blank" class="contact-item">
-              <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <a href="https://github.com/h3joseph" target="_blank" rel="noopener" class="contact-item">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
               <div><div class="ci-label">GitHub</div><div class="ci-val">h3joseph</div></div>
             </a>
+            <div class="contact-item contact-item-static">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+              <div><div class="ci-label">Localisation</div><div class="ci-val">Paris La Défense / Lille</div></div>
+            </div>
           </div>
         </div>
 
         <div class="contact-right reveal">
           <div class="photo-card-contact">
-            <img src="image/moi-face-mirroire.jpg" alt="Joseph Haccandy" class="contact-photo" />
-            <div class="photo-overlay-text"><span>"La prochaine page vous appartient."</span></div>
+            <img src="image/moi-face-mirroire.jpg" alt="Portrait de Joseph Haccandy" class="contact-photo" loading="lazy" />
+            <div class="photo-overlay-text"><span>« La prochaine page vous appartient. »</span></div>
           </div>
           <div class="cv-card-mini">
-            <h3>Mon CV complet</h3>
-            <p>Toutes mes expériences, compétences et formations en un seul document.</p>
-            <a href="static/cv/cv-complet.pdf" download class="btn-download magnetic">
+            <h3>Mon CV</h3>
+            <p>Mon parcours en finance, data et IA, en un seul document.</p>
+            <a href="static/cv/cv-finance-data.pdf" download class="btn-download magnetic">
               <svg viewBox="0 0 20 20" fill="none" width="16"><path d="M10 3v10M6 9l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="15" width="14" height="2" rx="1" fill="currentColor" opacity=".5"/></svg>
               Télécharger le CV
             </a>
+            <a href="static/cv/calendrier-alternance-inseec-2026-2028.pdf" target="_blank" rel="noopener" class="cv-card-link">Calendrier d'alternance INSEEC 2026 – 2028 (PDF)</a>
           </div>
         </div>
 
       </div>
     </div>
   </section>
+  </main>
 
   <footer>
-    <div class="kente-full-bar"></div>
+    <div class="kente-full-bar" aria-hidden="true"></div>
     <div class="footer-inner">
-      <span class="footer-logo">JH</span>
-      <p><em>Joseph Haccandy · Villeneuve-d'Ascq, France · 2025</em></p>
+      <span class="footer-logo" aria-hidden="true">JH</span>
+      <p><em>Attouman Joseph Marie Haccandy · Paris La Défense / Lille</em></p>
       <div class="footer-links">
         <a href="mailto:josephhaccandy@gmail.com">Email</a>
-        <a href="https://linkedin.com/in/joseph-haccandy" target="_blank">LinkedIn</a>
-        <a href="https://github.com/h3joseph" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/joseph-haccandy" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/h3joseph" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>

@@ -14,13 +14,13 @@ def index():
 def download_cv():
     """Téléchargement du CV PDF.
     Le fichier doit être placé dans :
-        static/cv/cv-complet.pdf
+        static/cv/cv-finance-data.pdf
     """
-    cv_path = os.path.join(app.static_folder, 'cv', 'cv-complet.pdf')
+    cv_path = os.path.join(app.static_folder, 'cv', 'cv-finance-data.pdf')
 
     if not os.path.exists(cv_path):
         return (
-            "CV non trouvé. Placez le fichier PDF dans static/cv/cv-complet.pdf",
+            "CV non trouvé. Placez le fichier PDF dans static/cv/cv-finance-data.pdf",
             404
         )
 
